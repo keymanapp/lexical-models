@@ -93,7 +93,7 @@ const source: LexicalModelSource = {
 
     // If a new word should be starting at the current caret position,
     // create an empty '' token to indicate this.
-    let tailToken = finalizedTokens[tokens.length - 1];
+    let tailToken = finalizedTokens[finalizedTokens.length - 1];
     if(!tailToken || tailToken.end != str.length) {
       finalizedTokens.push(emptyToken);
     }
