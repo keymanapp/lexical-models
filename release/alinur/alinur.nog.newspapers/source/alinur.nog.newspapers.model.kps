@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package>
+  <System>
+    <KeymanDeveloperVersion>18.0.255.0</KeymanDeveloperVersion>
+    <FileVersion>12.0</FileVersion>
+  </System>
+  <Options>
+    <ExecuteProgram></ExecuteProgram>
+    <ReadMeFile>readme.htm</ReadMeFile>
+    <LicenseFile>..\LICENSE.md</LicenseFile>
+  </Options>
+  <Info>
+    <Name URL="">Nogai (newspapers)</Name>
+    <Copyright URL="">© Alinur Aitzhanov</Copyright>
+    <Author URL="">Alinur Aitzhanov</Author>
+    <Version URL="">1.0</Version>
+    <Description URL="">Predictive text for Nogai (Cyrillic), built from Nogay-davysy and Shol-tavysy newspapers.</Description>
+  </Info>
+  <Files>
+    <File>
+      <Name>..\build\alinur.nog.newspapers.model.js</Name>
+    </File>
+    <File>
+      <Name>welcome.htm</Name>
+    </File>
+    <File>
+      <Name>readme.htm</Name>
+    </File>
+    <File>
+      <Name>..\LICENSE.md</Name>
+    </File>
+  </Files>
+  <Keyboards/>
+  <LexicalModels>
+    <LexicalModel>
+      <Name>Nogai (newspapers)</Name>
+      <ID>alinur.nog.newspapers</ID>
+            <Languages>
+        <Language ID="nog">Nogai</Language>
+      </Languages>
+    </LexicalModel>
+  </LexicalModels>
+  <RelatedPackages/>
+</Package>
